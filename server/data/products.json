@@ -52,5 +52,40 @@
       }
     ],
     "status": "active"
+  },
+  {
+    "productId": "PROD-1775113725891-UITGX3",
+    "token": "2c472551-0883-4ba0-9968-0ff03643ebba.c576a2c86e5218ea1d6ff7bbe9f66f63546435de261e4697c04af7dea2fd3af6",
+    "name": "Shoes",
+    "brand": "aravind",
+    "category": "Other",
+    "batchNumber": "23",
+    "manufacturingDate": "2026-03-16",
+    "description": "Shoes for men",
+    "registeredAt": "2026-04-02T07:08:45.893Z",
+    "scanCount": 0,
+    "scanLogs": [],
+    "status": "active"
+  },
+  {
+    "productId": "PROD-1775114668747-IK5NCX",
+    "token": "bfbd303f-42e2-4c6b-80dd-bc40302ce89f.1317f4540473fdc399a71b0ea2646bb23155a59671c3a30a0e4eec55a21d655d",
+    "name": "Shoes",
+    "brand": "aravind",
+    "category": "Luxury Goods",
+    "batchNumber": "23",
+    "manufacturingDate": "2026-03-16",
+    "description": "Shoes for men",
+    "registeredAt": "2026-04-02T07:24:28.751Z",
+    "scanCount": 1,
+    "scanLogs": [
+      {
+        "scanId": "SCAN-1775114756211",
+        "scannedAt": "2026-04-02T07:25:56.211Z",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0",
+        "ip": "::1"
+      }
+    ],
+    "status": "active"
   }
 ]

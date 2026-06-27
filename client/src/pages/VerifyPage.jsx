@@ -84,11 +84,12 @@ export default function VerifyPage() {
       {verifyResult && (() => {
         const style = resultStyles[verifyResult.result] || resultStyles.FAKE;
         return (
-          <div className={`card result-card ${style.className}`}>
-            <div className="result-header">
-              <span className="result-icon">{style.icon}</span>
-              <span className="result-label">{style.label}</span>
-            </div>
+          <div className="result-header">
+            <span className={`result-badge`}>
+              <span className="result-dot"></span>
+              {style.label}
+            </span>
+          </div>
             <p className="result-message">{verifyResult.message}</p>
 
             {verifyResult.product && (

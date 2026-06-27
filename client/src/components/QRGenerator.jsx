@@ -15,23 +15,14 @@ export default function QRGenerator({ qrData, productName }) {
   };
 
   return (
-    <div className="qr-container">
-      <div id="qr-canvas">
-        <QRCodeCanvas
-          value={qrData}
-          size={200}
-          level="H"
-          includeMargin={true}
-          imageSettings={{
-            src: "",
-            excavate: false,
-          }}
-        />
-      </div>
-      <p className="qr-label">Scan to verify: <strong>{productName}</strong></p>
-      <button className="btn btn-secondary" onClick={handleDownload}>
-        ⬇ Download QR Code
-      </button>
+  <div className="qr-container">
+    <div className="qr-frame" id="qr-canvas">
+      <QRCodeCanvas value={qrData} size={180} level="H" includeMargin={false} />
     </div>
-  );
+    <p className="qr-label">Scan to verify: <strong>{productName}</strong></p>
+    <button className="btn btn-secondary" onClick={handleDownload}>
+      ↓ Download QR Code
+    </button>
+  </div>
+);
 }
